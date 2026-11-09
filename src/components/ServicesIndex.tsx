@@ -24,7 +24,7 @@ const ICONS: Record<ServiceIcon, LucideIcon> = {
 };
 
 const META_DESCRIPTION =
-  'Mobile tyre fitting, puncture repair, locking wheel nut removal, emergency tyre replacement and jump starts across Oxford and Oxfordshire. 24/7, typically on site in 30-45 minutes, no call-out charge.';
+  'Mobile tyre fitting, puncture repair, locking wheel nut removal, emergency tyre replacement and jump starts across Oxford and Oxfordshire. 24/7, typically on site in 30-45 minutes.';
 
 function ServicesIndex() {
   const hubs = getHubLocations().filter(hub => !hub.slug.includes('-corridor'));
@@ -95,7 +95,7 @@ function ServicesIndex() {
             <p className="text-lg md:text-xl text-gray-400 mb-8">
               Everything a tyre bay does, done where your car already is. We bring the tyre machine, the balancer and
               the stock to your home, your workplace or the roadside &mdash; 24 hours a day, 365 days a year, typically
-              within 30 to 45 minutes, with no call-out charge.
+              within 30 to 45 minutes.
             </p>
 
             <div className="flex flex-wrap gap-3 mb-8">
@@ -106,10 +106,6 @@ function ServicesIndex() {
               <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
                 <Star className="w-5 h-5 fill-yellow-400 text-yellow-400" />
                 <span className="text-sm text-gray-300">4.9&#9733; &mdash; 151 Google reviews</span>
-              </div>
-              <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
-                <Shield className="w-5 h-5 text-[#1B3F8B]" />
-                <span className="text-sm text-gray-300">No call-out charge</span>
               </div>
             </div>
 

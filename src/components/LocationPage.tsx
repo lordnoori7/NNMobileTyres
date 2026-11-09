@@ -97,7 +97,7 @@ function LocationPage() {
     },
     {
       question: `How do I get a quote for mobile tyre fitting in ${location.name}?`,
-      answer: `Simply call us on 07362 638978 or send a WhatsApp with your tyre size and location. We'll get back to you with a quote straight away. We fit premium tyres from trusted brands like Michelin, Continental, and Pirelli — no hidden callout charges for the ${location.name} area.`,
+      answer: `Simply call us on 07362 638978 or send a WhatsApp with your tyre size and location. We'll get back to you with a quote straight away. We fit premium tyres from trusted brands like Michelin, Continental, and Pirelli.`,
     },
   ];
 
@@ -197,10 +197,10 @@ function LocationPage() {
   return (
     <div className="min-h-screen bg-black text-white overflow-x-hidden">
       <Helmet>
-        <title>{location.metaTitle ?? `Mobile Tyre Fitting ${location.name} | 24/7, No Call-Out Charge | NN Mobile Tyres`}</title>
+        <title>{location.metaTitle ?? `Mobile Tyre Fitting ${location.name} | 24/7 | NN Mobile Tyres`}</title>
         <meta
           name="description"
-          content={`Flat tyre in ${location.name}? We come to you 24/7, typically in ${location.responseTime}. No call-out charge, price agreed before we travel. Puncture repair, new tyres, locking wheel nuts. 4.9★ from 151 Google reviews.`}
+          content={`Flat tyre in ${location.name}? We come to you 24/7, typically in ${location.responseTime}. Price agreed before we travel. Puncture repair, new tyres, locking wheel nuts. 4.9★ from 151 Google reviews.`}
         />
         <link rel="canonical" href={canonicalUrl} />
         <meta property="og:type" content="website" />

@@ -203,8 +203,8 @@ function App() {
   return (
     <div className="min-h-screen bg-black text-white overflow-x-hidden">
       <Helmet>
-        <title>Mobile Tyre Fitting Oxford | 24/7, No Call-Out Charge | NN Mobile Tyres</title>
-        <meta name="description" content="Tyre fitter that comes to you in Oxford & Oxfordshire, 24/7: new tyres or puncture repair at home, work or roadside. No call-out charge. 4.9★ on Google." />
+        <title>Mobile Tyre Fitting Oxford | 24/7 | NN Mobile Tyres</title>
+        <meta name="description" content="Tyre fitter that comes to you in Oxford & Oxfordshire, 24/7: new tyres or puncture repair at home, work or roadside. 4.9★ on Google." />
         <link rel="canonical" href="https://nnmobiletyres.co.uk/" />
 
         <meta property="og:type" content="website" />

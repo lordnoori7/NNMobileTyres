@@ -4,7 +4,6 @@ import {
   Phone,
   MessageCircle,
   Clock,
-  Shield,
   Star,
   CheckCircle2,
   ChevronRight,
@@ -29,7 +28,7 @@ const BASE_URL = 'https://nnmobiletyres.co.uk';
 const CANONICAL = `${BASE_URL}/prices`;
 
 const META_DESCRIPTION =
-  'Mobile tyre fitting prices, Oxford & Oxfordshire: free quote by phone or WhatsApp in 2 minutes, price agreed before we travel, no call-out charge.';
+  'Mobile tyre fitting prices, Oxford & Oxfordshire: free quote by phone or WhatsApp in 2 minutes, price agreed before we travel.';
 
 const INCLUDED = [
   'Fitting the tyre with a professional tyre machine',
@@ -56,7 +55,7 @@ const FACTORS = [
   },
   {
     title: 'Time of day',
-    body: 'We answer at any hour and there is never a call-out charge. A call in the middle of the night can affect the overall figure, and if it does we will tell you on the phone before we travel.',
+    body: 'We answer at any hour. A call in the middle of the night can affect the overall figure, and if it does we will tell you on the phone before we travel.',
   },
   {
     title: 'Distance',
@@ -73,11 +72,6 @@ const FAQS = [
     question: 'Why are there no prices listed on this page?',
     answer:
       'Because a single number would be misleading. Tyre prices move with size, brand and stock, and quoting "from" figures that almost nobody actually pays is how customers end up arguing on a driveway. We give you a real figure for your actual tyre, before we travel, and that is the figure you pay.',
-  },
-  {
-    question: 'Do you charge a call-out fee?',
-    answer:
-      'No. There is no call-out charge anywhere in our coverage area, at any hour of the day or night, including weekends and bank holidays.',
   },
   {
     question: 'Is the quote you give on the phone the final price?',
@@ -132,18 +126,18 @@ function PricesPage() {
   return (
     <div className="min-h-screen bg-black text-white overflow-x-hidden">
       <Helmet>
-        <title>Mobile Tyre Fitting Prices Oxford | Free Quote, No Call-Out Fee</title>
+        <title>Mobile Tyre Fitting Prices Oxford | Free Quote, Price Agreed First</title>
         <meta name="description" content={META_DESCRIPTION} />
         <link rel="canonical" href={CANONICAL} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_GB" />
-        <meta property="og:title" content="Mobile Tyre Fitting Prices Oxford | Free Quote, No Call-Out Fee" />
+        <meta property="og:title" content="Mobile Tyre Fitting Prices Oxford | Free Quote, Price Agreed First" />
         <meta property="og:description" content={META_DESCRIPTION} />
         <meta property="og:image" content={`${BASE_URL}/hero-car.png`} />
         <meta property="og:url" content={CANONICAL} />
         <meta property="og:site_name" content="NN Mobile Tyres" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Mobile Tyre Fitting Prices Oxford | Free Quote, No Call-Out Fee" />
+        <meta name="twitter:title" content="Mobile Tyre Fitting Prices Oxford | Free Quote, Price Agreed First" />
         <meta name="twitter:description" content={META_DESCRIPTION} />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
         <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
@@ -165,7 +159,7 @@ function PricesPage() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border-[#E84420]/30 mb-6">
               <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-              <span className="text-sm text-[#E84420] font-medium">No call-out charge, ever</span>
+              <span className="text-sm text-[#E84420] font-medium">Price agreed before we travel</span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
@@ -174,15 +168,11 @@ function PricesPage() {
 
             <p className="text-lg md:text-xl text-gray-400 mb-8">
               We quote you a real figure for your actual tyre, by phone or WhatsApp, before we travel &mdash; and that
-              is the figure you pay. No call-out charge, no arriving-on-the-driveway surprises, and fitting, balancing,
+              is the figure you pay. No arriving-on-the-driveway surprises, and fitting, balancing,
               a new valve and disposal of your old tyre always included.
             </p>
 
             <div className="flex flex-wrap gap-3 mb-8">
-              <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
-                <Shield className="w-5 h-5 text-[#E84420]" />
-                <span className="text-sm text-gray-300">No call-out charge</span>
-              </div>
               <div className="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
                 <Clock className="w-5 h-5 text-[#1B3F8B]" />
                 <span className="text-sm text-gray-300">Quote before we travel</span>
@@ -418,8 +408,7 @@ function PricesPage() {
               </a>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              24/7, 365 days a year, across Oxford and Oxfordshire. No call-out charge.
-            </p>
+              24/7, 365 days a year, across Oxford and Oxfordshire. </p>
           </div>
         </div>
       </section>
