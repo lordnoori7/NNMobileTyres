@@ -197,15 +197,15 @@ function LocationPage() {
   return (
     <div className="min-h-screen bg-black text-white overflow-x-hidden">
       <Helmet>
-        <title>{location.metaTitle ?? `Mobile Tyre Fitting ${location.name} | 24/7 | NN Mobile Tyres`}</title>
+        <title>{location.metaTitle ?? `Mobile tyre fitting in ${location.name} | NN Mobile Tyres`}</title>
         <meta
           name="description"
-          content={`Flat tyre in ${location.name}? We come to you 24/7, typically in ${location.responseTime}. Price agreed before we travel. Puncture repair, new tyres, locking wheel nuts. 4.9★ from 151 Google reviews.`}
+          content={`Flat tyre in ${location.name}? We come to you 24/7, typically in ${location.responseTime}. We come to your home, workplace or roadside — price agreed before we travel. 4.9★ from 151 Google reviews.`}
         />
         <link rel="canonical" href={canonicalUrl} />
         <meta property="og:type" content="website" />
         <meta property="og:locale" content="en_GB" />
-        <meta property="og:title" content={`Mobile Tyre Fitting ${location.name} | NN Mobile Tyres`} />
+        <meta property="og:title" content={`Mobile tyre fitting in ${location.name} | NN Mobile Tyres`} />
         <meta
           property="og:description"
           content={`24/7 mobile tyre fitting in ${location.name}. Response time: ${location.responseTime}. Call or WhatsApp now.`}
@@ -393,6 +393,41 @@ function LocationPage() {
                   </div>
                 </div>
               )}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* Tyres at home or at work — hub pages */}
+      {isHub && (
+        <section className="relative py-12 md:py-16 bg-gradient-to-b from-[#0a0a0a] to-black">
+          <div className="w-full px-4 sm:px-6 lg:px-8 xl:px-12">
+            <div className="max-w-4xl">
+              <span className="text-[#1B3F8B] text-sm font-semibold tracking-wider uppercase">Home or Workplace</span>
+              <h2 className="text-2xl md:text-3xl font-bold mt-4 mb-4">
+                Tyres fitted at home or at work in {location.name}
+              </h2>
+              <p className="text-gray-400 text-base md:text-lg leading-relaxed mb-8">
+                We come to your driveway, your workplace car park, or the kerbside — wherever your car happens to be in {location.name}. No need to drive to a garage. We fit and balance new tyres on site, repair eligible punctures to British Standard BS AU 159, and can remove locking wheel nuts. Call us and we agree the price before we travel.
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <a
+                  href="tel:+447362638978"
+                  className="btn-primary px-6 py-3 rounded-full text-white font-semibold flex items-center justify-center gap-2"
+                >
+                  <Phone className="w-4 h-4" />
+                  Call 07362 638978
+                </a>
+                <a
+                  href="https://wa.me/447362638978"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-6 py-3 rounded-full border border-white/20 text-white font-semibold flex items-center justify-center gap-2 hover:bg-white/5 transition-colors"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  WhatsApp Us
+                </a>
+              </div>
             </div>
           </div>
         </section>
