@@ -214,8 +214,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'how-to-read-tyre-size',
     title: 'How to Read Your Tyre Size: A Complete Guide',
-    metaTitle: 'How to Read Tyre Size | What 205/55 R16 91V Means | NN Mobile Tyres',
-    metaDescription: 'Learn how to read your tyre size markings. We break down what 205/55 R16 91V means, where to find it, and why it matters. Guide from NN Mobile Tyres, Oxford.',
+    metaTitle: 'What do tyre numbers mean? 205/55 R16 91V explained',
+    metaDescription: 'What do the numbers on your tyre mean? We explain what 205/55 R16 91V means — width, aspect ratio, rim size, load index 91 (615 kg) and speed rating V (149 mph). NN Mobile Tyres, Oxford.',
     excerpt: 'Those numbers on the side of your tyre might look like a secret code, but they are actually straightforward once you know what each one means. Here is how to decode your tyre size.',
     readTime: '5 min read',
     publishedDate: '2026-03-22',
@@ -359,8 +359,8 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'how-often-check-tyre-pressure',
     title: 'How Often Should You Check Your Tyre Pressure?',
-    metaTitle: 'How Often to Check Tyre Pressure | Complete Guide | NN Mobile Tyres',
-    metaDescription: 'How often should you check tyre pressure? Learn why it matters, how to check, recommended PSI, and the effects of under and over inflation. NN Mobile Tyres, Oxford.',
+    metaTitle: 'How often should tyre pressures be checked? | NN Mobile Tyres',
+    metaDescription: 'How often should tyre pressures be checked? At least monthly and before every long journey. Learn how to check, recommended PSI, and effects of wrong pressure. NN Mobile Tyres, Oxford.',
     excerpt: 'Tyre pressure affects everything from grip and handling to fuel efficiency and tyre life. Here is how often to check, how to do it, and what the right pressure looks like.',
     readTime: '5 min read',
     publishedDate: '2026-03-26',

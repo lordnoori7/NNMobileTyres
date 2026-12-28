@@ -95,6 +95,10 @@ export const locations: LocationArea[] = [
       {
         question: 'I’ve had a blowout on the A34 near Abingdon — can you help?',
         answer: 'We do attend A34 incidents near the Marcham and Milton interchanges, provided you can stop somewhere safe. For live-lane motorway-style breakdowns always get everyone behind a barrier first, then call us with your location and direction of travel.'
+      },
+      {
+        question: 'Can you fit tyres at my home or workplace in Abingdon?',
+        answer: 'Yes — we come to your driveway, your workplace car park or the kerbside anywhere in Abingdon. We fit and balance new branded tyres on site, repair eligible punctures to BS AU 159, and can remove locking wheel nuts. Call 07362 638978 and we agree the price before we travel.'
       }
     ]
   },
@@ -173,6 +177,10 @@ export const locations: LocationArea[] = [
       {
         question: 'Do you cover the new Kingsmere and Graven Hill estates?',
         answer: 'We do. These newer developments are well within our Bicester coverage, and we’ll come to your driveway or kerbside — handy when a construction-site nail has left you with a flat overnight.'
+      },
+      {
+        question: 'Can you fit tyres at my home or workplace in Bicester?',
+        answer: 'Yes — we come to wherever the car is in Bicester, whether that is your driveway, a street outside your home, or your workplace car park. No need to drive anywhere on a damaged tyre. We fit and balance new tyres on site and repair eligible punctures to BS AU 159. Call 07362 638978 and we agree the price before we travel.'
       }
     ]
   },
@@ -249,6 +257,10 @@ export const locations: LocationArea[] = [
       {
         question: 'Do you cover Milton Park and the surrounding business parks?',
         answer: 'We do. Milton Park, Harwell Campus and the Didcot trading estates are all within our coverage, and we’re happy to attend workplace car parks for both company cars and fleet vans.'
+      },
+      {
+        question: 'Can you fit tyres at home or at work in Didcot?',
+        answer: 'Yes — we come to your driveway, any kerbside street, or your workplace car park in Didcot. We fit and balance new branded tyres on site, repair eligible punctures to BS AU 159, and remove locking wheel nuts. Call 07362 638978 and we agree the price before we travel.'
       }
     ]
   },
